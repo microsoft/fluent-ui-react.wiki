@@ -21,7 +21,6 @@ yarn test:watch
 ```bash
 node --inspect-brk node_modules/.bin/jest --runInBand [PATTERN_FOR_TEST_FILENAME]
 ```
-
 e.g.:
 ```bash
 node --inspect-brk node_modules/.bin/jest --runInBand ChatList*
