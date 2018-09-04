@@ -8,7 +8,7 @@ yarn test
 yarn test:watch
 
 # Run single test in watch mode with:
-yarn test: watch {test file}
+yarn test: watch {test filename}
 example: yarn test:watch button-test
 ```
 
