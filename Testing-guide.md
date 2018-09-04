@@ -6,6 +6,10 @@ yarn test
 
 # Run tests in watch mode with:
 yarn test:watch
+
+# Run single test in watch mode with:
+yarn test: watch {test file}
+example: yarn test:watch button-test
 ```
 
 
