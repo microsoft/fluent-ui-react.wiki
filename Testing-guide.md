@@ -1,4 +1,4 @@
-#### Running tests
+### Running tests
 
 ```bash
 # Run tests with:
@@ -9,7 +9,7 @@ yarn test:watch
 ```
 
 
-#### Debugging tests
+### Debugging tests
 
 1. Open `Chrome DevTools` and drag & drop the whole `react/` repo directory there, then click allow
 
@@ -21,7 +21,7 @@ yarn test:watch
 ```bash
 node --inspect-brk node_modules/.bin/jest --runInBand [PATTERN_FOR_TEST_FILENAME]
 ```
-e.g.:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; e.g.:
 ```bash
 node --inspect-brk node_modules/.bin/jest --runInBand ChatList*
 ```
