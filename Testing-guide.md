@@ -1,17 +1,29 @@
 ### Running tests
 
-```bash
-# Run tests with:
+#### Run tests with:
+```sh
 yarn test
-
-# Run tests in watch mode with:
-yarn test:watch
-
-# Run single test in watch mode with:
-yarn test: watch {test filename}
-example: yarn test:watch button-test
 ```
 
+#### Run tests in watch mode with:
+```sh
+yarn test:watch
+```
+
+#### Run single test in watch mode with:
+```sh
+yarn test:watch --testFilePattern=FILE_PATTERN --testNamePattern=NAME_PATTERN
+```
+or
+
+```sh
+yarn test:watch -F FILE_PATTERN -t NAME_PATTERN
+```
+
+Example:
+```sh
+yarn test:watch -F Menu -t "passes arbitrary props"
+```
 
 ### Debugging tests
 
